@@ -11,3 +11,7 @@ Logging into **contributr** with your GitHub account as well as utilizing GitHub
 ### Foundation
 
 **contributr** is built with `Python`, but to be more specific, `Django` (web framework).
+
+### How to contribute?
+
+First of you should fork the repo. After that head on over to [heroku](http://djenesis.herokuapp.com), input your email and get your invitation to chat with us on [slack](https://djenesis.slack.com/messages/general/).
