@@ -12,6 +12,10 @@ Logging into **contributr** with your GitHub account as well as utilizing GitHub
 
 **contributr** is built with `Python`, but to be more specific, `Django` (web framework).
 
+### About Djenesis
+
+The group which has brought you **contributr**. A group formed through a post on reddit which sought out like-minded programmers who were willing to join in and help build a web-application using Django (web framework) while learning all that we do and use in the process. Between reading documentation in our free time to help build **contributr** and sharing the knowledge we already have with each other, no matter what, we continue to learn and teach ourselves new things!
+
 ### How to contribute?
 
-First of you should fork the repo. After that head on over to [heroku](http://djenesis.herokuapp.com), input your email and get your invitation to chat with us on [slack](https://djenesis.slack.com/messages/general/).
+First of you should fork the repo. After that, head on over to [heroku](http://djenesis.herokuapp.com), input your email, and get your invitation to chat with us on [slack](https://djenesis.slack.com/messages/general/).
