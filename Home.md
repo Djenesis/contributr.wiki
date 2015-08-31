@@ -8,6 +8,8 @@
 
 Logging into **contributr** with your GitHub account as well as utilizing GitHub's Search API, you will be searching for projects based the whatever search criteria you have chosen; whether it be a specific language, framework, or any other interests you may have.
 
+<a href="http://imgur.com/rUljQ1p"><img src="http://i.imgur.com/rUljQ1p.png" title="source: imgur.com" /></a>
+
 ### Foundation
 
 **contributr** is built with `Python`, but to be more specific, `Django` (web framework).
