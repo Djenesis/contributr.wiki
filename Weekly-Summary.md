@@ -5,3 +5,5 @@ Testing! Week 1 has been all about development preparation - getting everything 
 Considering this is a learning group and the majority of us are learning as we go, this week has also consisted of reading a lot of documentation as well as other basic articles on how to properly [write a git commit message](http://chris.beams.io/posts/git-commit/).
 
 Getting set up includes starting the Django project **contributr**, setting up testing with [`pip-tools`](https://github.com/nvie/pip-tools), [`pytest-django`](https://pytest-django.readthedocs.org/en/latest/), and [`Travis-CI`](http://docs.travis-ci.com/user/languages/python/). To catch up also read about python virtual environments (and how to set the SECRET_KEY in them) [in this tutorial](http://www.marinamele.com/taskbuster-django-tutorial/settings-different-environments-version-control).
+
+<a href="http://imgur.com/AZEUvlX"><img src="http://i.imgur.com/AZEUvlX.png" title="source: imgur.com" /></a>
