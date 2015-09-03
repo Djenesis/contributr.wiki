@@ -89,3 +89,20 @@ Right. On to some serious work. We have divided the project requirements into di
 ```bash
 cd contributr/requirements/
 ```
+Now, we will use a text file which holds all the packages needed and their version numbers to install all of them with one command:
+
+```bash
+pip install -r requirements_dev.txt
+``` 
+
+Whoa! Space-age-fu! Now, do the same thing with the testing requirements:
+
+```bash
+pip install -r requirements_test.txt
+```
+
+Superb! Pretty neat, isn't it? We can see all the packages currently installed in the virtual environment by running:
+
+```bash
+pip freeze
+```
