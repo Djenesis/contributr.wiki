@@ -8,6 +8,7 @@ This guide is aimed towards beginners who haven't contributed to open-source pro
 
 You are welcome to [join our Slack group](djenesis.herokuapp.com). This is where we discuss the project and make decisions. We love having new people and their ideas and contributions. The Slack is also a good place to ask questions and get help. 
 
+*Note: This guide was written to work with an Ubuntu installation and uses the corresponding commands for demonstrations. Commands for Windows and Mac and possibly changes in commands for alternate Linux distributions will be included soon.*
 # All Jedis Fork & Clone
 
 The very first step to becoming a  Contributr Jedi is to, of course, have a copy of the project to hack and improve (or maybe create an evil twin). Creating a fork is exactly that, creating a twin, an identical copy. 
@@ -15,5 +16,45 @@ The very first step to becoming a  Contributr Jedi is to, of course, have a copy
 
 "Well, now I have a copy of the project in my GitHub profile, how do I work on it?" Good question! To start working on the project, you need a copy of the thing in your computer. This is called a 'clone' copy. To clone the repo, choose a folder of your liking on your hard disk, where you want to keep this project, and run these commands:  
 
-`cd into/your/folder`  
-`git clone https://github.com/padawan/contributr.git`
+```bash
+cd into/your/folder
+git clone https://github.com/padawan/contributr.git
+```
+
+Now you have a copy of the project, ready to be worked upon. But you need to gear up before you can begin any actual combat training. And therefore we have the tactfully named next section...
+
+# Gearing Up
+
+Before you can write or edit any code, or attempt to run the development server, or the test suite, you need to get some work done. You can, of course use any text-editor of choice (although if you're not using vim, I will probably count you for a weakling and an inferior life-form). This section will help you set up environments for development and testing, each with specific packages and settings. 
+
+Let's start at the very beginning.
+
+## Installing pip 
+
+pip is an extremely useful package manager utility we will be using to install, remove or upgrade our packages. It's super simple to install:
+
+On Debian and Ubuntu:
+```bash
+sudo apt-get install python-pip
+```
+On Fedora:
+```bash
+sudo yum install python-pip
+```
+
+Good. Now that we got that out of our way, we can get in to installing all sorts of packages. We'll begin with the most important one, our virtual environment.
+
+## vitualenv and virtualenvwrapper
+
+A virtual environment lets you create multiple development setups on your system with potentially different versions of packages or packages and tools specific to a single environment without affecting the system-wide packages. The tool which helps us do this is called `vitualenv`. `virtualenvwrapper` is an extension of `virtualenv` that lets us manage different virtual environments. Let's go ahead and install both of them:
+
+```bash
+sudo pip install virtualenv
+sudo pip install virtualenvwrapper
+```
+
+Nice work! Now we're getting somewhere! Onwards to setting up our virtual environment and other seemingly frustrating and unexciting project setup!
+
+## Creating your virtual environment
+
+
