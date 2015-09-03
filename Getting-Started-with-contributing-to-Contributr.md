@@ -57,4 +57,27 @@ Nice work! Now we're getting somewhere! Onwards to setting up our virtual enviro
 
 ## Creating your virtual environment
 
+To create our virtual environment, we need to point it to our python installation. A quick way to investigate that is to run: 
 
+```bash
+which python3
+```
+
+It will return the path to the python3 installation (you may be using Python 2.7, I'm not judging). For me, it returned `/usr/bin/python3`. It may differ for you. In any case, now that we solved that mystery, let's create our virtual environment:
+
+```bash
+mkvirtualenv --python=/usr/bin/python3 contributr-dev
+```
+Please note that you don't need to run this command in any specific directory, you may stay where you ran the `git clone` command, where local copy of the project is.
+
+'contributr-dev' is what we will call the new virtual environment. You may call it any name, but it's always a good idea to give it a name which makes sense to your project (except if you chose 'batman',then stick with 'batman'). You will notice that your command shell has a prefix `(contributr-dev)` to it. This indicates that this is the active virtualenv. To deactivate the current virtualenv:
+
+```bash
+deactivate
+```
+
+And to activate it again:
+
+```bash
+workon contributr-dev
+```
