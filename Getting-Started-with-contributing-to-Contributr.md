@@ -25,7 +25,7 @@ Now you have a copy of the project, ready to be worked upon. But you need to gea
 
 # Gearing Up
 
-Before you can write or edit any code, or attempt to run the development server, or the test suite, you need to get some work done. You can, of course use any text-editor of choice (although if you're not using vim, I will probably count you for a weakling and an inferior life-form). This section will help you set up environments for development and testing, each with specific packages and settings. 
+Before you can write or edit any code, or attempt to run the development server, or the test suite, you need to get some work done. You can, of course use any text-editor of choice (although if you're not using vim, I will probably count you for a weakling and an inferior life-form). This section will help you set up your environment for development and testing. 
 
 Let's start at the very beginning.
 
@@ -57,20 +57,20 @@ Nice work! Now we're getting somewhere! Onwards to setting up our virtual enviro
 
 ## Creating your virtual environment
 
-To create our virtual environment, we need to point it to our python installation. A quick way to investigate that is to run: 
+To create our virtual environment, we need to point it to our python installation. A quick way to investigate its installation directory is to run: 
 
 ```bash
 which python3
 ```
 
-It will return the path to the python3 installation (you may be using Python 2.7, I'm not judging). For me, it returned `/usr/bin/python3`. It may differ for you. In any case, now that we solved that mystery, let's create our virtual environment:
+It will return the path to the python3 installation (you may be using Python 2.7, I'm not judging). For me, it returned `/usr/bin/python3`. It may be different for you. In any case, now that we solved that mystery, let's create our virtual environment:
 
 ```bash
 mkvirtualenv --python=/usr/bin/python3 contributr-dev
 ```
-Please note that you don't need to run this command in any specific directory, you may stay where you ran the `git clone` command, where local copy of the project is.
+Please note that you don't need to run this command in any specific directory, you may stay where you ran the `git clone` command, where your local copy of the project is.
 
-'contributr-dev' is what we will call the new virtual environment. You may call it any name, but it's always a good idea to give it a name which makes sense to your project (except if you chose 'batman',then stick with 'batman'). You will notice that your command shell has a prefix `(contributr-dev)` to it. This indicates that this is the active virtualenv. To deactivate the current virtualenv:
+'contributr-dev' is what we will call the new virtual environment. You may give it any name you like, but it's always a good idea to give it a name which makes sense to your project (except if you chose 'batman',then stick with 'batman'). You will notice that your command shell has a prefix `(contributr-dev)` to it. This indicates that this is the active virtualenv. To deactivate the current virtualenv:
 
 ```bash
 deactivate
@@ -84,7 +84,7 @@ workon contributr-dev
 
 ## Installing the requirements
 
-Right. On to some serious work. We have divided the project requirements into different types of builds, development, testing and production. Your `contributr-dev` environment will double up as a development environment as well as your testing environment. Therefore, we need to install both the corresponding requirements. You will do so by cd'ing into the `requirements` folder, which will look like this if you're still at where you ran `git clone`:
+Right. On to some serious work. We have divided the project requirements into different types of builds: development, testing and production. Your `contributr-dev` environment will double up as a development environment as well as your testing environment. Therefore, we need to install both the corresponding requirements. You will do so by cd'ing into the `requirements` folder, the command for which will look like this if you're still at the location where you ran the `git clone` command:
 
 ```bash
 cd contributr/requirements/
@@ -124,7 +124,7 @@ Or (no judging):
 ```bash
 gedit postactivate 
 ```
-Add these two lines to the file that opens up:
+Add these two lines to the file which is presented to you:
 
 ```python
 export SECRET_KEY="skdhfsd32423#$%^$%&DFG_454567)346(dfg34345"
@@ -149,7 +149,7 @@ unset SECRET_KEY
 unset DJANGO_SETTINGS_MODULE
 ```
 
-Congratulations young Padawan, for you have successfully completed the training! A very select few make it all the way without as much as a scratch, but here you stand! However, before you leave the training fields, you must pass the test. And we need to get you ready for this last, and final stage.
+Congratulations young Padawan, you have successfully completed the training course! A very select few make it all the way without as much as a scratch, but here you stand! However, before you leave the training fields, you must pass a final test. And we need to get you ready for this last, and final stage.
 
 ## You are ready
 You've now edited the `postactivate` and `predeactivate` files and are now ready to run the local development server to see if everything is set up right, and works. Type `cd` to go to your home folder and `cd` into the clone directory. 
@@ -168,7 +168,7 @@ Well done! Now the project setup is complete, and your test awaits.
 python -m pytest
 ```
 
-The test suite will run and decide if you will, eventually join the Jedi. 
+The test suite will run and decide if you pass the test (pun intensifies) and eventually join the Holy Order of The Jedi. 
 
 If the Force deemed you worthy, you may proceed to the final stage of your trial. Invoke the mighty server:
 
@@ -178,6 +178,6 @@ python manage.py runserver
 
 *Note: Oh! The Dark Side are influencing the outcome of your trial by making packages disappear! (you might have to run `pip install dj-static` to make the command work. This will be fixed ASAP.) Damn it Dark Side!*
 
-And of course, go to localhost:8000 in your favorite browser, and if you are indeed worthy, you will know. 
+And of course, go to localhost:8000 in your favorite browser (read Firefox), and you will know if you are indeed, truly worthy. 
 
-Thank you for following this guide. We hope it is self-explanatory. If not, feel free to drop by the [Slack group](djenesis.herokuapp.com) for resolving any issues, find help with the project in any way or simply shoot ideas at us. A good further reading would be the [Pull Request Guidelines](https://github.com/Djenesis/contributr/wiki/Pull-Request-Guidelines) once you're ready to roll out code. May the Force be with you.
+Thank you for following this guide. We hope it is self-explanatory. If not, feel free to drop by the [Slack group](djenesis.herokuapp.com) for resolving any issues, improving the guide, find help with the project in any way or simply shoot ideas at us. A good further reading would be the [pull request guidelines](https://github.com/Djenesis/contributr/wiki/Pull-Request-Guidelines) once you're ready to roll out code. May the Force be with you.
