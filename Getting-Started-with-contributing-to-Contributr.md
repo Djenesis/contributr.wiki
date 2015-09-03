@@ -81,3 +81,11 @@ And to activate it again:
 ```bash
 workon contributr-dev
 ```
+
+## Installing the requirements
+
+Right. On to some serious work. We have divided the project requirements into different types of builds, development, testing and production. Your `contributr-dev` environment will double up as a development environment as well as your testing environment. Therefore, we need to install both the corresponding requirements. You will do so by cd'ing into the `requirements` folder, which will look like this if you're still at where you ran `git clone`:
+
+```bash
+cd contributr/requirements/
+```
