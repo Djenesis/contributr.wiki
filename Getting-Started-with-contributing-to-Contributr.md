@@ -127,7 +127,7 @@ gedit postactivate
 Add these two lines to the file which is presented to you:
 
 ```python
-export SECRET_KEY="skdhfsd32423#$%^$%&DFG_454567)346(dfg34345"
+export SECRET_KEY="your_secret_key"
 export DJANGO_SETTINGS_MODULE="contributr.settings.local"
 ``` 
 
