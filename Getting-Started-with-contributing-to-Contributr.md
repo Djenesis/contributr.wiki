@@ -106,3 +106,68 @@ Superb! Pretty neat, isn't it? We can see all the packages currently installed i
 ```bash
 pip freeze
 ```
+Only one more step to go. Let's wrap this up!
+
+## Setting the settings
+
+As I mentioned before, Contributr has different settings for different build environments, and we need to point our virtual environment to the correct one in order to make sure the project has everything it needs to run on our local development server. Enough talk! Run this command to go into your virtual environments configuration folder:
+
+```bash
+cd $VIRTUAL_ENV/bin
+```
+Make sure the `contributr-dev` virtual environment is active. This folder holds files that lets you do things, namely set environment variables and so on, specifically for the current virtual environment. What you will be doing, precisely, is set-up `SECRET_KEY` and `DJANGO_SETTINGS_MODULE` variables as environment variables for the virtual environment `contributr-dev`. The project settings are set-up to obtain them from the environment. This is done to a) Keep the SECRET_KEY safe by not having it in a text format in the settings module and b) To enable the project to work with different settings according the build environment (dev-testing or production). Let's do this right now! We'll set the variables in a file  called `postactivate` which, not so surprisingly can be used to perform actions once the corresponding virtual environment is activated. Edit the file likewise:
+
+```bash
+vim postactivate
+```
+Or (no judging):
+```bash
+gedit postactivate 
+```
+Add these two lines to the file that opens up:
+
+```python
+export SECRET_KEY="skdhfsd32423#$%^$%&DFG_454567)346(dfg34345"
+export DJANGO_SETTINGS_MODULE="contributr.settings.local"
+``` 
+
+Save and close this file. Now we will unset these variables using the `postdeactivate` file. Open it by running the commands: 
+
+```bash
+vim postdeactivate
+```
+
+or (my oh my):
+```bash
+gedit postdeactivate
+```
+
+And add these lines:
+
+```python
+unset SECRET_KEY
+unset DJANGO_SETTINGS_MODULE
+```
+
+Congratulations young Padawan, for you have successfully completed the training! A very select few make it all the way without as much as a scratch, but here you stand! However, before you leave the training fields, you must pass the test. And we need to get you ready for this last, and final stage.
+
+## You are ready
+You've now edited the `postactivate` and `predeactivate` files and are now ready to run the local development server to see if everything is set up right, and works. Type `cd` to go to your home folder and `cd` into the clone directory. 
+
+Type `deactivate` to deactivate the virtualenv and run the command `workon contributr-dev` to activate the virtualenv again. This is necessary to set the environment variables we just set. `cd` into the folder that contains the `manage.py` file and run the command:
+
+```bash
+python manage.py migrate
+```
+
+*Note: Depending on whether the issue is resolved or not, you might have to run `pip install dj-static` to make the command work. This will be fixed ASAP.*
+
+After you've made the migrations, run the command:
+
+```bash
+python manage.py runserver
+```
+
+And of course, go to localhost:8000 in your favorite browser, and if you are indeed worthy, you will know. 
+
+Thank you for following this guide. We hope it is self-explanatory. If not, feel free to drop by the [Slack group](djenesis.herokuapp.com) for resolving any issues, find help with the project in any way or simply shoot ideas at us. A good further reading would be the [Pull Request Guidelines](https://github.com/Djenesis/contributr/wiki/Pull-Request-Guidelines) once you're ready to roll out code. May the Force be with you.
