@@ -2,7 +2,7 @@
 
 Greetings young Padawan! So you've decided to venture forth and join our ranks in building something useful and maybe earn some programming-wisdom along the way. We are grateful. There is much to learn. And this guide will help you get on the right tracks, right from the very start.
 
-This guide is aimed towards beginners who haven't contributed to open-source projects before, or haven't worked with a team of developers. However, it is expected that you are familiar with Python, Django and Git. This tutorial will guide you with the work-flow of the project and how to contribute and get involved. Speaking of which...
+This guide is aimed towards beginners who haven't contributed to open-source projects before, or haven't worked with a team of developers. However, it is expected that you are familiar with Python, Django and Git. This tutorial will help you with the project setup and will give instructions to run the test suite.
 
 ### Getting Involved
 
@@ -160,13 +160,23 @@ Type `deactivate` to deactivate the virtualenv and run the command `workon contr
 python manage.py migrate
 ```
 
-*Note: Depending on whether the issue is resolved or not, you might have to run `pip install dj-static` to make the command work. This will be fixed ASAP.*
+Well done! Now the project setup is complete, and your test awaits.
 
-After you've made the migrations, run the command:
+"What is this test?!" you ask. Well, it's a test! (pun intended) Run this command to see if the Force is string in you:
+
+```bash
+python -m pytest
+```
+
+The test suite will run and decide if you will, eventually join the Jedi. 
+
+If the Force deemed you worthy, you may proceed to the final stage of your trial. Invoke the mighty server:
 
 ```bash
 python manage.py runserver
 ```
+
+*Note: Oh! The Dark Side are influencing the outcome of your trial by making packages disappear! (you might have to run `pip install dj-static` to make the command work. This will be fixed ASAP.) Damn it Dark Side!*
 
 And of course, go to localhost:8000 in your favorite browser, and if you are indeed worthy, you will know. 
 
