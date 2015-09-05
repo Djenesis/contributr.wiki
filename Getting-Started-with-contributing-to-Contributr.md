@@ -6,7 +6,7 @@ This guide is aimed towards beginners who haven't contributed to open-source pro
 
 ### Getting Involved
 
-You are welcome to [join our Slack group](djenesis.herokuapp.com). This is where we discuss the project and make decisions. We love having new people and their ideas and contributions. The Slack is also a good place to ask questions and get help. 
+You are welcome to [join our Slack group](https://djenesis.herokuapp.com). This is where we discuss the project and make decisions. We love having new people and their ideas and contributions. The Slack is also a good place to ask questions and get help. 
 
 *Note: This guide was written to work with an Ubuntu installation and uses the corresponding commands for demonstrations. Commands for Windows and Mac and possibly changes in commands for alternate Linux distributions will be included soon.*
 # All Jedis Fork & Clone
