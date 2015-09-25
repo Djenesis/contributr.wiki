@@ -2,13 +2,13 @@
 
 `Check these guidelines before accepting a pull request or committing to the repo`
 
-1. Does the PR pass all tests? Check __Travis__ status for this build.
+1. Does the PR pass all tests? Check _Travis_ status for this build.
 2. Is the PR up to date with the `master` branch?
-3. Are the PR commit messages __well-written__ and __verbose__? Do they follow [these guidelines](http://chris.beams.io/posts/git-commit/)?
+3. Are the PR commit messages _well-written_ and _verbose_? Do they follow [these guidelines](http://chris.beams.io/posts/git-commit/)?
 4. Does the PR reference the correct Issue?
-5. Is the code quality good?
-6. Have at least __two__ people taken a look at the code and changes?
-7. Are there __tests__ for _newly introduced code_? If not, it needs to be tested before merging into `master`.
+5. Do the code follow the [PEP 8 style guide](https://www.python.org/dev/peps/pep-0008/) for Python?
+6. Have at least _two_ people taken a look at the code and changes?
+7. Are there _tests_ for _newly introduced code_? If not, it needs to be tested before merging into `master`.
 
 Some helpful literature:
 
