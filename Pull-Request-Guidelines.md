@@ -1,7 +1,6 @@
-`These guidelines are for commits made to the __Djenesis/contributr__ repo`
+These guidelines are for commits made to the *Djenesis/contributr* repo
 
-`Check these guidelines before accepting a pull request or committing to the repo`
-
+Check these guidelines before accepting a pull request (PR) or committing to the repo:
 1. Does the PR pass all tests? Check _Travis_ status for this build.
 2. Is the PR up to date with the `master` branch?
 3. Are the PR commit messages _well-written_ and _verbose_? Do they follow [these guidelines](http://chris.beams.io/posts/git-commit/)?
